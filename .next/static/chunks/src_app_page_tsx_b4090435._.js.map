@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///Users/mehrobsanginov/Desktop/dilpur/marketPlace/src/app/page.tsx"],"sourcesContent":["\"use client\";\nimport { redirect } from \"next/navigation\";\nimport React, { useEffect } from \"react\";\n\nexport default function Page() {\n  useEffect(() => {\n    redirect(\"./male\");\n  }, []);\n  return <div>page</div>;\n}\n"],"names":[],"mappings":";;;;;AACA;AACA;;;AAFA;;;AAIe,SAAS;;IACtB,IAAA,0KAAS;0BAAC;YACR,IAAA,iJAAQ,EAAC;QACX;yBAAG,EAAE;IACL,qBAAO,6LAAC;kBAAI;;;;;;AACd;GALwB;KAAA","debugId":null}}]
+}
